@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ครัวบ้านใต้ | รสชาติแท้แบบใต้ ทุกคำอบอุ่นเหมือนบ้าน</title>
+    <!-- Google Fonts: Kanit & Sarabun สำหรับภาษาไทยที่อ่านง่ายและทันสมัย -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. แถบเมนูด้านบน (Sticky Navbar) -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.png" alt="โลโก้ครัวบ้านใต้" class="logo-img">
+                <span class="brand-name">ครัวบ้านใต้</span>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนูนำทาง">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">หน้าแรก</a></li>
+                    <li><a href="#features" class="nav-link">จุดเด่น</a></li>
+                    <li><a href="#promotions" class="nav-link">โปรโมชั่น</a></li>
+                    <li><a href="#menu" class="nav-link">เมนูแนะนำ</a></li>
+                    <li><a href="#catering" class="nav-link">รับจัดเลี้ยง</a></li>
+                    <li><a href="#contact" class="nav-link">ติดต่อเรา</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary nav-cta">สั่งอาหาร / จองโต๊ะ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. แบนเนอร์หลัก (Hero Section) -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg">
+            <img src="images/banner.jpg" alt="แบนเนอร์อาหารใต้ ครัวบ้านใต้" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="badge">ต้นตำรับอาหารพื้นเมืองสงขลา</span>
+            <h1 class="hero-title">รสชาติแท้แบบใต้<br>ทุกคำอบอุ่นเหมือนบ้าน</h1>
+            <p class="hero-subtitle">ปรุงสดใหม่ทุกจาน ด้วยวัตถุดิบสดใหม่จากทะเลสงขลา และเครื่องแกงสูตรดั้งเดิมโขลกเองถึงเครื่อง</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary btn-lg">ดูเมนูอาหาร</a>
+                <a href="#catering" class="btn btn-outline-light btn-lg">ติดต่อรับจัดเลี้ยง</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. จุดเด่นของร้าน (Why Choose Us) -->
+    <section id="features" class="section bg-primary">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ทำไมต้องครัวบ้านใต้</span>
+                <h2 class="section-title">ความใส่ใจในทุกจาน เหมือนทำให้คนในครอบครัวทาน</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-01.png" alt="บรรยากาศอบอุ่นเหมือนบ้าน" class="feature-icon">
+                    </div>
+                    <h3>สูตรต้นตำรับครัวบ้านใต้</h3>
+                    <p>รักษารสชาติอาหารใต้พื้นเมืองแท้ๆ กลมกล่อม จัดจ้าน อบอุ่นเหมือนทานข้าวฝีมือแม่ที่บ้าน</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-02.png" alt="ปรุงสดใหม่จานต่อจาน" class="feature-icon">
+                    </div>
+                    <h3>สดใหม่จากทะเลสงขลา</h3>
+                    <p>คัดสรรวัตถุดิบอาหารทะเลและผักพื้นบ้านสดใหม่วันต่อวัน ปรุงร้อนจานต่อจานพร้อมเสิร์ฟ</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-03.png" alt="ราคาคุ้มค่า สบายกระเป๋า" class="feature-icon">
+                    </div>
+                    <h3>ชุดเซ็ตสุดคุ้ม สบายกระเป๋า</h3>
+                    <p>จัดชุดเมนูข้าวแกงใต้และอาหารจานเดียวในราคาเข้าถึงง่าย อิ่มอร่อยได้ทุกมื้อ</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-04.png" alt="เครื่องแกงสูตรดั้งเดิม" class="feature-icon">
+                    </div>
+                    <h3>เครื่องแกงโขลกเองถึงเครื่อง</h3>
+                    <p>ใช้เครื่องแกงสูตรลับประจำครอบครัว หอมสมุนไพรไทยและขมิ้นแท้ ไม่ใส่สารกันบูด</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrap">
+                        <img src="images/icon-05.png" alt="ครอบคลุมทุกบริการในสงขลา" class="feature-icon">
+                    </div>
+                    <h3>ครบทุกบริการในที่เดียว</h3>
+                    <p>พร้อมให้บริการทั้งนั่งทานที่ร้าน บรรยากาศเป็นกันเอง สั่งกลับบ้าน เดลิเวอรี และรับจัดเลี้ยง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. โปรโมชั่นสุดคุ้ม (Special Promotions) -->
+    <section id="promotions" class="section bg-secondary">
+        <div class="container">
+            <div class="promo-wrapper">
+                <div class="promo-image-box">
+                    <img src="images/promotion.jpg" alt="โปรโมชั่นชุดแกงใต้จัดเต็ม ครัวบ้านใต้" class="promo-img">
+                </div>
+                <div class="promo-content">
+                    <span class="badge">โปรโมชั่นพิเศษประจำเดือน</span>
+                    <h2 class="section-title text-left">ชุดแกงใต้จัดเต็ม อิ่มคุ้มครบเซ็ต</h2>
+                    <p class="promo-desc">
+                        อิ่มอร่อยกับเมนูขายดีประจำร้าน จับคู่ความอร่อยแบบใต้แท้ๆ ในราคาสุดพิเศษ เริ่มต้นเพียง <strong>89 - 129 บาท/ชุด</strong> เสิร์ฟพร้อมข้าวสวยร้อนๆ และผักเคียงสดกรอบ
+                    </p>
+                    <ul class="promo-highlights">
+                        <li>ปรุงสดใหม่ทุกออเดอร์ ไม่ค้างคืน</li>
+                        <li>เลือกสั่งทานที่ร้าน หรือสั่งกลับบ้าน / เดลิเวอรีได้ทันที</li>
+                        <li>ฟรี! ชุดผักเหนาะพื้นบ้านเมื่อสั่งครบ 2 ชุดขึ้นไป</li>
+                    </ul>
+                    <div class="promo-actions">
+                        <a href="#contact" class="btn btn-primary btn-lg">สั่งชุดโปรโมชั่นเลย</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. เมนูแนะนำ (Signature Menu) -->
+    <section id="menu" class="section bg-primary">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">เมนูยอดนิยม</span>
+                <h2 class="section-title">เมนูแนะนำต้องลองของครัวบ้านใต้</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="products-grid">
+                <!-- สินค้า 1 -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-01.jpg" alt="ชุดแกงไตปลา + แกงเหลืองไข่ปลาริวกิว" class="product-img">
+                        <span class="product-price-tag">129 บาท / ชุด</span>
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">ชุดแกงไตปลา + แกงเหลืองไข่ปลาริวกิว</h3>
+                        <p class="product-desc">จับคู่ความเข้มข้นถึงเครื่องแกงใต้แท้ๆ เสิร์ฟพร้อมข้าวสวยร้อนๆ และผักเคียงสดกรอบ</p>
+                        <button class="btn btn-primary btn-block order-btn" data-menu="ชุดแกงไตปลา + แกงเหลืองไข่ปลาริวกิว (129.-)">สั่งเมนูนี้</button>
+                    </div>
+                </article>
+
+                <!-- สินค้า 2 -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-02.jpg" alt="ผัดสะตอกุ้งสดพร้อมข้าวสวย" class="product-img">
+                        <span class="product-price-tag">129 บาท / ชุด</span>
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">ผัดสะตอกุ้งสดพร้อมข้าวสวย</h3>
+                        <p class="product-desc">กุ้งทะเลสงขลาตัวโตเนื้อเด้ง ผัดกับสะตอข้าวเม็ดอวบและพริกแกงกะปิหอมกรุ่น</p>
+                        <button class="btn btn-primary btn-block order-btn" data-menu="ผัดสะตอกุ้งสดพร้อมข้าวสวย (129.-)">สั่งเมนูนี้</button>
+                    </div>
+                </article>
+
+                <!-- สินค้า 3 -->
+                <article class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-03.jpg" alt="ชุดขนมจีนน้ำยาใต้เข้มข้น" class="product-img">
+                        <span class="product-price-tag">89 บาท / ชุด</span>
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-title">ชุดขนมจีนน้ำยาใต้เข้มข้น</h3>
+                        <p class="product-desc">เส้นขนมจีนเหนียวนุ่ม ราดน้ำยากะทิเนื้อปลาเน้นๆ หอมเครื่องแกงขมิ้น พร้อมผักสดครบชุด</p>
+                        <button class="btn btn-primary btn-block order-btn" data-menu="ชุดขนมจีนน้ำยาใต้เข้มข้น (89.-)">สั่งเมนูนี้</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. บริการรับจัดเลี้ยง (Catering Service) -->
+    <section id="catering" class="section catering-section">
+        <div class="container">
+            <div class="catering-box">
+                <div class="catering-content">
+                    <span class="badge badge-gold">บริการพิเศษสำหรับองค์กรและงานพิธี</span>
+                    <h2 class="catering-title">บริการรับจัดเลี้ยงนอกสถานที่ & ข้าวกล่อง</h2>
+                    <p class="catering-text">
+                        ไม่ว่าจะเป็นงานบุญ งานประชุม สัมมนา หรืองานเลี้ยงสังสรรค์ในครอบครัว <strong>ครัวบ้านใต้</strong> พร้อมดูแลเรื่องอาหารใต้รสชาติต้นตำรับ จัดเซ็ตเมนูและงบประมาณได้ตามความต้องการ การันตีความสดใหม่ สะอาด และตรงเวลา
+                    </p>
+                    <div class="catering-features">
+                        <span>✓ เซ็ตข้าวกล่องงานประชุม</span>
+                        <span>✓ บุฟเฟต์อาหารใต้จัดเลี้ยง</span>
+                        <span>✓ วัตถุดิบทะเลสดใหม่จากสงขลา</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-lg">ขอใบเสนอราคา / สอบถามคิวว่าง</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. ข้อมูลติดต่อและที่ตั้ง (Location & Footer) -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-wrap">
+                        <img src="images/logo.png" alt="โลโก้ครัวบ้านใต้" class="footer-logo">
+                        <h3>ครัวบ้านใต้</h3>
+                    </div>
+                    <p>ร้านอาหารไทยพื้นเมืองภาคใต้ รสชาติแท้แบบใต้ ทุกคำอบอุ่นเหมือนบ้าน เปิดให้บริการทั้งนั่งทานที่ร้าน สั่งกลับบ้าน และรับจัดเลี้ยง</p>
+                </div>
+
+                <div class="footer-info">
+                    <h4>ข้อมูลติดต่อและที่ตั้งร้าน</h4>
+                    <ul class="contact-list">
+                        <li><strong>ที่ตั้งร้าน:</strong> อำเภอเมืองสงขลา จังหวัดสงขลา</li>
+                        <li><strong>เวลาเปิด-ปิด:</strong> เปิดทุกวัน 09:00 – 20:30 น.</li>
+                        <li><strong>โทรศัพท์:</strong> 08X-XXX-XXXX</li>
+                        <li><strong>Line Official:</strong> @kruabaantai</li>
+                    </ul>
+                </div>
+
+                <div class="footer-actions">
+                    <h4>สั่งอาหารหรือสอบถามเส้นทาง</h4>
+                    <p>สามารถโทรสั่งอาหารล่วงหน้า หรือทักแชทเพื่อสอบถามคิวรับจัดเลี้ยงได้ทันที</p>
+                    <div class="footer-btn-group">
+                        <a href="tel:0800000000" class="btn btn-primary">โทรสั่งอาหารทันที</a>
+                        <a href="https://maps.google.com/?q=Songkhla" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">เปิดแผนที่ Google Maps</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 ครัวบ้านใต้ (Krua Baan Tai). สงวนลิขสิทธิ์ทั้งหมด.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal แจ้งเตือนเมื่อกดสั่งเมนู -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="ปิดหน้าต่าง">×</button>
+            <span class="badge">สั่งอาหารกับครัวบ้านใต้</span>
+            <h3>รายการที่คุณเลือก</h3>
+            <p id="selectedMenuText" class="selected-menu-name"></p>
+            <p class="modal-desc">กรุณาติดต่อสั่งซื้อผ่านช่องทางโทรศัพท์หรือ Line Official เพื่อให้ทางร้านปรุงสดใหม่พร้อมเสิร์ฟให้คุณทันที</p>
+            <div class="modal-buttons">
+                <a href="tel:0800000000" class="btn btn-primary btn-block">โทรสั่งเลย (08X-XXX-XXXX)</a>
+                <a href="#contact" class="btn btn-secondary btn-block" id="modalContactBtn">ดูช่องทางติดต่อทั้งหมด</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
